@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: agripower
+    env: docker
+    autoDeploy: true
+    plan: free
+    healthCheckPath: /
+    # Render will build using the Dockerfile in the repo root
